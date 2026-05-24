@@ -77,7 +77,7 @@ Built entirely with the Python standard library - no external dependencies requi
 
 Step 1 - Clone the repository:
 
-    git clone https://github.com/YOUR_USERNAME/quiz-app.git
+    git clone https://github.com/V0ID-8/quiz-app.git
     cd quiz-app
 
 Step 2 - Verify Python installation:
