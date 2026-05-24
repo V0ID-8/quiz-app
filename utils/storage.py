@@ -8,7 +8,7 @@ Handles all JSON file operations for the quiz application:
 - Saving and loading quiz history
 """
 
-impory json
+import json
 import os
 
 
@@ -46,7 +46,7 @@ def save_json_file(filepath, data):
 
 
 
-def load_questions(filepath="questions.json":
+def load_questions(filepath="questions.json"):
     """
     Load quiz questions from a JSON file.
     
